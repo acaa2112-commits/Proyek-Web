@@ -1,0 +1,169 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f7e7f0;
+}
+
+/* Header */
+header {
+  background: #9e2b80;
+  color: rgb(197, 150, 196);
+  padding: 20px 0;
+  text-align: center;
+}
+
+.judul-header {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.8em;
+  color: #e18cca;
+  margin-bottom: 5px;
+}
+
+.subjudul-header {
+  font-family: 'Poppins', sans-serif;
+  color: #48072f;
+  letter-spacing: 1px;
+}
+
+/* Navigasi */
+nav {
+  background: #d57cbc;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd9f4;
+}
+
+/* Konten */
+section {
+  padding: 30px;
+  background: white;
+  margin: 25px auto;
+  width: 90%;
+  max-width: 1000px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #80547d;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Beranda */
+.intro {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Tentang */
+.tentang-text {
+  max-width: 800px;
+  margin: auto;
+  text-align: justify;
+}
+
+/* Daftar Tenda */
+.tenda-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.tenda-card {
+  background: #fff0fa;
+  border: 2px solid #f4cdea;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tenda-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.tenda-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.tenda-card h3 {
+  color: #d761ae;
+  margin: 8px 0 5px;
+}
+
+.status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.tersedia { background: #65c87a; }
+.disewa { background: #f46b6b; }
+
+/* Keuntungan */
+#keuntungan {
+  text-align: center;
+  margin: 40px auto;
+  max-width: 1000px;
+}
+
+.keuntungan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.keuntungan-grid div {
+  background-color: #ffe6f2;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Kontak */
+.kontak-list {
+  list-style: none;
+  text-align: center;
+  padding: 0;
+  line-height: 2;
+}
+
+/* Footer */
+footer {
+  background: #e18cca;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+/* Responsif */
+@media (max-width: 600px) {
+  section { padding: 20px; }
+  .tenda-card img { height: 140px; }
+}
+
